@@ -1,0 +1,5 @@
+samples/valid-utp.json:TEST eligibility info: trade 2 cond '@  I': no last (I); no high-low (I)
+samples/valid-utp.json:TEST eligibility info: trade 3 cond '@  W': no last (W); no high-low (W)
+samples/valid-utp.json:TEST eligibility info: trade 5 cond '@ Z ': no last (Z first-last)
+samples/valid-utp.json:TEST eligibility info: trade 7 cond '@ L ': no last (L utp-cutoff)
+samples/valid-utp.json:TEST bar: high=11.00 low=8.00 last=10.20 volume=1150

@@ -1,0 +1,63 @@
+{
+  "tape": "A",
+  "symbol": "TEST",
+  "listing_participant": "N",
+  "end_of_last_sale_eligibility": "16:00:10",
+  "trades": [
+    {
+      "time": "09:30:00",
+      "price": "10.00",
+      "size": 100,
+      "cond": "    ",
+      "participant": "N"
+    },
+    {
+      "time": "09:31:00",
+      "price": "12.00",
+      "size": 50,
+      "cond": "   I",
+      "participant": "N"
+    },
+    {
+      "time": "09:33:00",
+      "price": "11.00",
+      "size": 400,
+      "cond": "   B",
+      "participant": "P"
+    },
+    {
+      "time": "10:00:00",
+      "price": "9.50",
+      "size": 200,
+      "cond": "  Z ",
+      "participant": "P"
+    },
+    {
+      "time": "10:30:00",
+      "price": "10.10",
+      "size": 100,
+      "cond": "  L ",
+      "participant": "P"
+    },
+    {
+      "time": "10:31:00",
+      "price": "10.30",
+      "size": 100,
+      "cond": "  L ",
+      "participant": "N"
+    },
+    {
+      "time": "11:00:00",
+      "price": "10.60",
+      "size": 100,
+      "cond": " F  ",
+      "participant": "Q"
+    }
+  ],
+  "stated": {
+    "high": "10.60",
+    "low": "9.50",
+    "last": "10.60",
+    "volume": 1050
+  }
+}

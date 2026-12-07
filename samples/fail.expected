@@ -1,0 +1,10 @@
+samples/fail.json:TEST cond-slots error: trade 6 cond '   W': 'W' is not a CTS code (it is a UTP code)
+samples/fail.json:TEST eligibility info: trade 2 cond '   I': no last (I); no high-low (I)
+samples/fail.json:TEST eligibility info: trade 3 cond '   B': no last (B); no high-low (B)
+samples/fail.json:TEST eligibility info: trade 4 cond '  Z ': no last (Z first-last)
+samples/fail.json:TEST eligibility info: trade 5 cond '  L ': no last (L cts-note3)
+samples/fail.json:TEST eligibility info: trade 6 cond '   W': no last (W); no high-low (W); no volume (W)
+samples/fail.json:TEST last-notes error: trade 5 at 10.10 is the stated last, but L (cts-note3) stops it from setting the last
+samples/fail.json:TEST bar error: last recomputed 10.00, stated 10.10
+samples/fail.json:TEST bar info: cause=notes-ignored
+samples/fail.json:TEST bar: high=10.10 low=9.50 last=10.00 volume=850

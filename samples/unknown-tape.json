@@ -1,0 +1,18 @@
+{
+  "tape": "D",
+  "symbol": "TEST",
+  "listing_participant": "N",
+  "end_of_last_sale_eligibility": "16:00:10",
+  "trades": [
+    {
+      "time": "09:33:00",
+      "price": "11.00",
+      "size": 400,
+      "cond": "   B",
+      "participant": "P"
+    }
+  ],
+  "stated": {
+    "volume": 400
+  }
+}
