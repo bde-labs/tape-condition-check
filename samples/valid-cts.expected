@@ -1,0 +1,5 @@
+samples/valid-cts.json:TEST eligibility info: trade 2 cond '   I': no last (I); no high-low (I)
+samples/valid-cts.json:TEST eligibility info: trade 3 cond '   B': no last (B); no high-low (B)
+samples/valid-cts.json:TEST eligibility info: trade 4 cond '  Z ': no last (Z first-last)
+samples/valid-cts.json:TEST eligibility info: trade 5 cond '  L ': no last (L cts-note3)
+samples/valid-cts.json:TEST bar: high=10.60 low=9.50 last=10.60 volume=1050
